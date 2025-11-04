@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "username": "shradha.test88@gmail.com",
+      "password": "test"
+    },
+    {
+      "username": "jane_smith",
+      "password": "MySecret!45"
+    }
+  ]
+}
