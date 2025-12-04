@@ -15,8 +15,6 @@ await page.screenshot({ path: 'screenshot.png' });
 
 
 
-test.only('search in google press press sequentially ', async({page}) =>{
 
 
 
-});

@@ -12,5 +12,8 @@
     "@types/node": "^24.0.10",
     "allure-commandline": "^2.34.1",
     "allure-playwright": "^3.3.3"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.2.0"
   }
 }
