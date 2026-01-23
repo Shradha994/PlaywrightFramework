@@ -11,7 +11,7 @@ exports.LoginPage = class LoginPage {
 
     }
     async Launchurl() {
-        await this.page.goto('https://ecommerce-playground.lambdatest.io/index.php?route=account/login');
+        await this.page.goto(process.env.URL || "https://ecommerce-playground.lambdatest.io/index.php?route=account/login");
     }
 
     async validLogin(username, password) {

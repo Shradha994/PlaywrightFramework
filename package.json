@@ -2,7 +2,9 @@
   "name": "playwrightauto",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:cucumber": "cucumber-js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -14,6 +16,7 @@
     "allure-playwright": "^3.3.3"
   },
   "dependencies": {
-    "@cucumber/cucumber": "^12.2.0"
+    "@cucumber/cucumber": "^12.2.0",
+    "dotenv": "^17.2.3"
   }
 }

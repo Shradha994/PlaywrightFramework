@@ -11,7 +11,7 @@ await page.pause(20000);
 });
 
 
-test.only('handle multiselect dropdown', async({page}) =>{
+test('handle multiselect dropdown', async({page}) =>{
 
 await page.goto("https://demoqa.com/select-menu");
 await page.locator("#cars").selectOption(['volvo','saab']);

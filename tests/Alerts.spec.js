@@ -29,7 +29,7 @@ await page.getByRole('button',{name :'Click for JS Confirm'}).click();
 await expect(page.locator("#result")).toHaveText("You clicked: Ok");
 });
 
-test.only('handle prompt dialog box', async({page}) =>{
+test('handle prompt dialog box', async({page}) =>{
 
     await page.goto("https://the-internet.herokuapp.com/javascript_alerts");
 
