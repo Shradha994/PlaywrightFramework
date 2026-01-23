@@ -28,17 +28,24 @@ dotenv.config({
  */
 const config = ({
   testDir: './tests',
-  timeout: 40000,
+  timeout: 30000,
   expect: {
-    timeout: 40000
-
+    timeout: 10000
   },
-use:{
-  screenshot:'on',
-  
+  fullyParallel: true,
+  forbidOnly: !!process.env.CI,
+  retries: process.env.CI ? 2 : 0,
+  workers: process.env.CI ? 4 : undefined,
+  reporter: [
+    ['html'],
+    ['allure-playwright'],
+    ['dot']
+  ],
+  use:{
+    screenshot: process.env.CI ? 'only-on-failure' : 'on',
+    video: process.env.CI ? 'retain-on-failure' : 'off',
+    trace: process.env.CI ? 'retain-on-failure' : 'off',
   },
-  reporter: [["html"],["allure-playwright"]],
- 
   projects: [
     {
       name: 'Chromium',
